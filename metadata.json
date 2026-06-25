@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A Google Material You inspired calculator with rounded corners, vibrant dynamic color accents, and responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
